@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Français pratique</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+<header class="top">
+  <div class="in">
+    <h1 lang="fr">Français pratique</h1>
+    <nav aria-label="Navigation principale" style="flex:1;display:flex;min-width:0"><ul class="tabs" id="tabs"></ul></nav>
+    <button class="btn setbtn" id="btn-set" data-act="settings" aria-label="Réglages - Settings"><span aria-hidden="true">⚙</span> <span lang="fr">Réglages</span></button>
+  </div>
+</header>
+<div class="banner" id="banner" hidden>
+  <p><span lang="fr">Avant de commencer, teste ton micro et ta voix (30 secondes).</span> <span class="en" lang="en">Before you start, test your microphone and voice (30 seconds).</span></p>
+  <button class="btn main" data-act="banner-open"><span lang="fr">Tester</span></button>
+  <button class="btn ghost" data-act="banner-dismiss"><span lang="fr">Plus tard</span></button>
+</div>
+<main id="main" tabindex="-1"><p lang="fr">Chargement...</p></main>
+<footer>
+  <p lang="fr"><strong>Français pratique</strong> - <span lang="en">a one-month speaking programme</span></p>
+  <p><span lang="fr">La reconnaissance vocale est assurée par ton navigateur. Tes enregistrements restent sur ton appareil.</span> <span lang="en">Speech recognition is provided by your browser. Your recordings stay on your device.</span></p>
+  <p><span lang="fr">Transcriptions phonétiques à faire valider par un francophone.</span> <span lang="en">Phonetic transcriptions to be checked by a French speaker.</span></p>
+</footer>
+<div class="dlg-back" id="dlg" hidden role="dialog" aria-modal="true" aria-labelledby="dlg-title">
+  <div class="dlg-box">
+    <header><h2 id="dlg-title"><span lang="fr">Réglages</span> <span class="en small" lang="en">Settings</span></h2>
+      <button class="btn close" data-act="settings-close" aria-label="Fermer - Close">×</button></header>
+    <div id="dlg-body"></div>
+  </div>
+</div>
+<div class="toast" id="toast" hidden role="status" aria-live="polite"></div>
+<!-- Contenu : référence commune puis les 5 blocs. Le moteur se charge en dernier. -->
+<script src="data/reference.js"></script>
+<script src="data/bloc1.js"></script>
+<script src="data/bloc2.js"></script>
+<script src="data/bloc3.js"></script>
+<script src="data/bloc4.js"></script>
+<script src="data/bloc5.js"></script>
+<script src="moteur.js"></script>
+</body>
+</html>
